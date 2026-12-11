@@ -5,7 +5,7 @@ int n = int.Parse(Console.ReadLine()!);
 double S = 0;
 if (n <= 0)
 {
-    Console.WriteLine("Количество членов должно быть больше нуля!");
+    Console.WriteLine("Количество членов должно быть больше нуля");
 }
 else
 {
@@ -20,5 +20,5 @@ else
 
         S += Math.Pow(x, i) / f;
     }
-    Console.WriteLine($"Сумма S = {S:F2}");
+    Console.WriteLine($"S = {S:F2}");
 }
